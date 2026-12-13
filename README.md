@@ -22,7 +22,7 @@ Computer Science @ McMaster · Incoming SWE Intern @ [Clio](https://www.clio.com
 ### 💼 where i've worked
 
 **[Clio](https://www.clio.com)** - incoming swe intern, accounting reporting team (jan – aug 2027)  
-**[Boundless AI](https://www.getboundless.ai)** - swe intern. shipped fundready (lead qualification, django) from spec to prod in 6 weeks
+**[Boundless AI](https://www.getboundless.ai)** - swe intern. shipped fundready (lead qualification, django) from spec to prod in 6 weeks  
 **[DeltaHacks](https://www.deltahacks.com)** - technical vp. leading 5 devs on the stack for mcmaster's largest hackathon (1,000+ applicants)  
 **[My Workplace Edge](https://www.myworkplaceedge.com)** - ai systems dev. prototyped a rag-powered ai lesson coach w/ intent routing + safety layer  
 **[Pareon Biosystems](https://www.pareonbiosystems.com)** - swe intern. built their full-stack storefront + 15 rest apis backing 100+ researcher orders  
